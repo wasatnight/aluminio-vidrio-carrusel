@@ -89,6 +89,17 @@ export function App() {
                 {name}
               </a>
             ))}
+            <button
+              type="button"
+              className="button nav-quote-mobile"
+              onClick={() => {
+                setMenu(false)
+                openQuote()
+                quoteTrigger.current = menuButton.current
+              }}
+            >
+              Cotiza tu proyecto
+            </button>
           </nav>
           <button className="button header-quote" onClick={() => openQuote()}>
             Cotiza tu proyecto

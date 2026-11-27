@@ -1365,3 +1365,25 @@ input[type="checkbox"] {
 }
 
 /* Fin del carrusel cinematográfico */
+/* Cotización desde el menú móvil */
+
+.nav .nav-quote-mobile {
+  display: none;
+}
+
+@media (max-width: 850px) {
+  .nav.open .nav-quote-mobile {
+    display: flex;
+    width: 100%;
+    margin-top: 8px;
+    min-height: 48px;
+    border-radius: 4px;
+    background: #f2d3a0;
+    color: #142c4c;
+    font-weight: 700;
+  }
+
+  .nav.open .nav-quote-mobile:hover {
+    background: #ffe5bd;
+  }
+}
