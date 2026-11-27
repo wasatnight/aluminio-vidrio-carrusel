@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { contact, products, type Product, type ProjectType } from './data'
+import { HeroCarousel } from './HeroCarousel'
 import { Brand, Icon, Modal, Photo } from './ui'
 import { Materials, Gallery } from './Showcase'
 import { Quote } from './Quote'
@@ -57,9 +58,7 @@ export function App() {
     </header>
     <main id="contenido" tabIndex={-1}>
       <section className="hero" aria-labelledby="hero-title">
-        <figure className="hero-figure">
-          <Photo name="hero" alt="Ventanal corredizo de aluminio blanco con vista a un patio con jardín" eager className="hero-photo" />
-        </figure>
+        <HeroCarousel />
         <div className="hero-copy">
           <p className="eyebrow"><span className="rule" aria-hidden="true" /> Amozoc de Mota, Puebla <span className="rule" aria-hidden="true" /></p>
           <h1 id="hero-title"><span>Espacios que</span> <em>transforman.</em></h1>
