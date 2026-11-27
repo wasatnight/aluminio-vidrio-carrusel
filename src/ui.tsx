@@ -15,10 +15,30 @@ export function Icon({ name, size = 20 }: { name: 'arrow' | 'diagonal' | 'down' 
 }
 
 export function Brand() {
-  return <a className="brand" href="#inicio" aria-label="Aluminio y Vidrio Carrusel, inicio">
-
-    <span><strong>Carrusel</strong><small>Aluminio y vidrio</small></span>
-  </a>
+  return (
+    <a className="brand" href="#inicio"
+      aria-label="Aluminio y Vidrio Carrusel, inicio">
+      <svg
+        width="42"
+        height="50"
+        viewBox="0 0 42 50"
+        fill="none"
+        stroke="#f2d3a0"
+        strokeWidth="1.8"
+        aria-hidden="true"
+        style={{ flexShrink: 0 }}
+      >
+        <rect x="2" y="2" width="38" height="46" />
+        <path d="M21 2V48 M2 25H40 M8 19L16 10 M26 39L34 30" />
+      </svg>
+      <span>
+        <strong>Carrusel</strong>
+        <small style={{ color: '#f2d3a0' }}>
+          Aluminio y vidrio
+        </small>
+      </span>
+    </a>
+  )
 }
 
 export function Photo({ name, alt, eager = false, className = '' }: { name: string; alt: string; eager?: boolean; className?: string }) {
