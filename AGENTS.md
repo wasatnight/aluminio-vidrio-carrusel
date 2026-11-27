@@ -1,0 +1,3 @@
+# Aluminio y Vidrio Carrusel
+Trabaja únicamente en E:\Programacion\aluminio-vidrio-carrusel. Lee EXTENDED_HANDOFF.md, DESIGN_SYSTEM.md y ASSETS_REQUIRED.md antes de editar. Actualiza el handoff tras cada hito. Demo local en español. No publiques, configures hosting, crees repositorios, hagas commits ni empaquetes ZIP. No añadas credenciales, servicios de pago ni dependencias innecesarias.
+Conserva datos tipados y centralizados. No inventes información comercial ni identifiques imágenes ilustrativas como instalaciones de Carrusel. El cotizador funciona en memoria y abre canales externos solo mediante una acción explícita del visitante. Comprueba el build con npm.cmd run build.
